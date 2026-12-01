@@ -4,28 +4,27 @@ import { motion } from "framer-motion";
 const Timeline = () => {
   const experiences = [
     {
-      title: "Senior Full Stack Developer",
-      company: "Tech Company",
-      period: "2023 - Present",
-      description: "Leading development of scalable web applications",
+      title: "Engineering Lead / Project Lead",
+      company: "MetaKlouds",
+      period: "Mar 2025 - Present",
+      description: "Lead delivery of AI agents and full-stack products from client discovery through rollout.",
     },
     {
-      title: "Full Stack Developer",
-      company: "Software Agency",
-      period: "2021 - 2023",
-      description: "Built modern React and Node.js applications",
+      title: "Software Engineer",
+      company: "TruMemo",
+      period: "Feb 2022 - Nov 2025",
+      description: "Built healthcare operations features for patient records, incidents, and care plans.",
     },
     {
-      title: "Frontend Developer",
-      company: "Startup",
-      period: "2020 - 2021",
-      description: "Developed responsive user interfaces",
+      title: "Software Engineer (Contract)",
+      company: "MetaKlouds",
+      period: "Jan 2024 - Apr 2024",
+      description: "Led delivery and worked on the interactive React timeline for Intralign.",
     },
     {
-      title: "Junior Developer",
-      company: "Freelance",
-      period: "2019 - 2020",
-      description: "Started journey in web development",
+      title: "MERN Stack Developer",
+      company: "Dark Army Studios",
+      period: "Jan 2023 - Oct 2023",
     },
   ];
 
@@ -71,7 +70,7 @@ const Timeline = () => {
       >
         {experiences.map((item, index) => (
           <TimelineItem
-            key={index}
+            key={item.period}
             {...item}
             index={index}
             variants={itemVariants}
@@ -94,6 +93,7 @@ const TimelineItem = ({ title, company, period, description, index, variants }) 
       <h2>{title}</h2>
       <p>{company}</p>
       <span>{period}</span>
+      {description && <p className="timelineDescription">{description}</p>}
     </motion.div>
   </motion.div>
 );

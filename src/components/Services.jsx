@@ -69,7 +69,7 @@ const Services = () => {
           variants={itemVariants}
           whileHover={{ scale: 1.02 }}
         >
-          <h3>3+</h3>
+          <h3>4+</h3>
           <span>Years Experience</span>
         </motion.div>
 

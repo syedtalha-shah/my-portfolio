@@ -1,52 +1,13 @@
 import React, { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import TypeWriter from "typewriter-effect";
 import { BsArrowUpRight, BsChevronDown } from "react-icons/bs";
 import Terminal from "./Terminal";
 import ParticleBackground from "./ParticleBackground";
 import ErrorBoundary from "./ErrorBoundary";
 
-const Home = ({ ratio }) => {
-  const clientCount = useRef(null);
-  const projectCount = useRef(null);
+const Home = () => {
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef, { once: true });
-
-  const animationClientCount = () => {
-    let count = 0;
-    const target = 100;
-    const duration = 1500;
-    const increment = target / (duration / 16);
-    
-    const timer = setInterval(() => {
-      count += increment;
-      if (count >= target) {
-        count = target;
-        clearInterval(timer);
-      }
-      if (clientCount.current) {
-        clientCount.current.textContent = Math.floor(count);
-      }
-    }, 16);
-  };
-
-  const animationProjectCount = () => {
-    let count = 0;
-    const target = 500;
-    const duration = 1500;
-    const increment = target / (duration / 16);
-    
-    const timer = setInterval(() => {
-      count += increment;
-      if (count >= target) {
-        count = target;
-        clearInterval(timer);
-      }
-      if (projectCount.current) {
-        projectCount.current.textContent = Math.floor(count);
-      }
-    }, 16);
-  };
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -100,21 +61,7 @@ const Home = ({ ratio }) => {
           </motion.h1>
 
           <motion.div variants={itemVariants}>
-            <TypeWriter
-              options={{
-                strings: [
-                  "Full Stack Developer",
-                  "React Specialist",
-                  "Node.js Expert",
-                  "Problem Solver",
-                ],
-                autoStart: true,
-                loop: true,
-                wrapperClassName: "typewriterpara",
-                cursor: "|",
-                cursorClassName: "typewriterpara",
-              }}
-            />
+            <p className="typewriterpara">Engineering Lead</p>
           </motion.div>
 
           <motion.div variants={itemVariants}>
@@ -128,23 +75,17 @@ const Home = ({ ratio }) => {
             <motion.article
               variants={statsVariants}
               whileHover={{ scale: 1.05 }}
-              onViewportEnter={animationClientCount}
             >
-              <p>
-                +<span ref={clientCount}>0</span>
-              </p>
-              <span>Clients Worldwide</span>
+              <p>AI Agents</p>
+              <span>Voice, chat, and scoping</span>
             </motion.article>
 
             <motion.article
               variants={statsVariants}
               whileHover={{ scale: 1.05 }}
-              onViewportEnter={animationProjectCount}
             >
-              <p>
-                +<span ref={projectCount}>0</span>
-              </p>
-              <span>Projects Done</span>
+              <p>Full Stack</p>
+              <span>TypeScript, React, Node.js</span>
             </motion.article>
 
             <motion.article
