@@ -60,7 +60,7 @@ const Work = () => {
         viewport={{ once: true, amount: 0.1 }}
         style={{ position: "relative", zIndex: 1 }}
       >
-        {data.projects.map((project, index) => (
+        {data.projects.map((project) => (
           <ProjectCard key={project.title} project={project} variants={cardVariants} />
         ))}
       </motion.section>
@@ -82,7 +82,8 @@ const ProjectCard = ({ project, variants }) => {
               className="project-card__link"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              title="View Live Demo"
+              title="View project website"
+              aria-label={`View ${project.title} website`}
             >
               <FiExternalLink />
             </motion.a>
@@ -96,6 +97,7 @@ const ProjectCard = ({ project, variants }) => {
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
               title="View Source Code"
+              aria-label={`View ${project.title} source code`}
             >
               <FiGithub />
             </motion.a>

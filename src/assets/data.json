@@ -1,52 +1,46 @@
 {
   "projects": [
     {
-      "title": "Trumemo",
-      "description": "A robust healthcare management system for agencies supporting individuals with developmental disabilities. Features comprehensive patient data management, progress tracking, incident reports, behavior monitoring, and customizable care plan templates.",
+      "title": "Electra",
+      "description": "Led engineering delivery for an AI agent platform, including Smart Scoping for requirements and document generation, voice and chat support agents, and operational monitoring.",
+      "url": "https://electraos.ai/",
+      "imgSrc": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "tech": ["React", "Next.js", "NestJS", "WebSockets"]
+    },
+    {
+      "title": "TruMemo",
+      "description": "Built healthcare operations workflows for patient records, progress tracking, incident reporting, and care plans. Integrated APIs and worked on Redux state management and PDF generation.",
       "url": "https://trumemo.com",
-      "github": "https://github.com/syedtalha-shah",
       "imgSrc": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
-      "tech": ["React", "Node.js", "MongoDB", "Redux"]
+      "tech": ["React", "Angular", "Node.js", "MongoDB"]
+    },
+    {
+      "title": "Highland Tech",
+      "description": "Led delivery of the marketing website and its inquiry workflows, including the Electra AI chat integration.",
+      "url": "https://highlandtech.ai/",
+      "imgSrc": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+      "tech": ["React", "Vite", "TypeScript", "NestJS"]
     },
     {
       "title": "Intralign",
-      "description": "A business development roadmap tool for strategic planning and operational alignment. Features an interactive timeline for visualizing and tracking strategic initiatives with robust collaboration features.",
+      "description": "Led project delivery and worked on an interactive React timeline for a strategic planning platform.",
       "url": "https://intralign.ai",
-      "github": "https://github.com/syedtalha-shah",
       "imgSrc": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
       "tech": ["React", "TypeScript", "Tailwind CSS"]
     },
     {
-      "title": "Electra",
-      "description": "An AI-powered multi-agent business assistant platform. Features dynamic multi-step forms, advanced multi-field filtering, interactive data tables, and real-time WebSocket communication for live chat and agent interactions.",
-      "url": "https://electra.ai",
-      "github": "https://github.com/syedtalha-shah",
-      "imgSrc": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
-      "tech": ["React", "Tailwind CSS", "Material-UI", "WebSocket"]
-    },
-    {
       "title": "Voyage Vite",
-      "description": "A web admin panel for property and vehicle rental operations. Features Google Maps integration for interactive search, robust multi-criteria filtering, user management with secure authentication, and real-time data synchronization.",
+      "description": "Built rental administration workflows for property and vehicle listings, with map search, filters, user management, and content updates.",
       "url": "https://voyagevite.com/",
-      "github": "https://github.com/syedtalha-shah",
       "imgSrc": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
       "tech": ["React", "Vite", "Google Maps API", "Node.js"]
     },
     {
       "title": "Portfolio Website",
       "description": "A modern, animated portfolio website showcasing projects and skills. Features smooth animations, dark theme, and responsive design.",
-      "url": "/",
       "github": "https://github.com/syedtalha-shah/my-portfolio",
       "imgSrc": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
       "tech": ["React", "Framer Motion", "SCSS"]
-    },
-    {
-      "title": "Real-time Dashboard",
-      "description": "A data visualization dashboard with real-time updates, interactive charts, and customizable widgets. Designed for analytics and monitoring.",
-      "url": "https://voyagevite.com/",
-      "github": "https://github.com/syedtalha-shah",
-      "imgSrc": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
-      "tech": ["Vue.js", "D3.js", "WebSocket", "Express"]
     }
   ]
 }

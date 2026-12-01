@@ -12,7 +12,7 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: <AiFillLinkedin />,
-      href: "https://www.linkedin.com/in/syed-talha-jan-093005189",
+      href: "https://www.linkedin.com/in/syed-talha-093005189/",
       label: "LinkedIn",
     },
     {

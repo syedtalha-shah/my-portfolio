@@ -915,7 +915,7 @@ const Jarvis = () => {
     if (command.includes("who is") || command.includes("who are you") || command.includes("introduce") || 
         command.includes("tell me about") || command.includes("what do you know about") ||
         (command.includes("about") && (command.includes("talha") || command.includes("you") || command.includes("him")))) {
-      respond("Talha is a Full Stack Developer specializing in React and Node.js. He has worked with over 100 clients worldwide and completed more than 500 projects. He's an expert in building modern web applications with technologies like React, Node.js, MongoDB, and more. He's passionate about creating efficient, scalable solutions and delivering high-quality software.");
+      respond("Talha is an Engineering Lead at MetaKlouds. He builds AI agents and full-stack products with TypeScript, React, and Node.js.");
       return;
     }
     
@@ -923,7 +923,7 @@ const Jarvis = () => {
     if (command.includes("background") || command.includes("experience") || command.includes("history") || 
         command.includes("where") && command.includes("from") || command.includes("education") || 
         command.includes("qualification") || command.includes("degree")) {
-      respond("Talha is a skilled Full Stack Developer with extensive experience in web development. He has successfully completed over 500 projects and worked with more than 100 clients globally. His expertise spans across modern web technologies and he's known for delivering high-quality, scalable applications.");
+      respond("Talha leads AI agent and full-stack product delivery at MetaKlouds. He previously worked as a software engineer at TruMemo, where he built healthcare operations software.");
       return;
     }
     
@@ -940,7 +940,7 @@ const Jarvis = () => {
     if (command.includes("what does") || command.includes("what do") || command.includes("profession") ||
         command.includes("occupation") || command.includes("job") || command.includes("career") ||
         command.includes("developer") || command.includes("programmer") || command.includes("coder")) {
-      respond("Talha is a Full Stack Developer who creates web and mobile applications. He works with both frontend and backend technologies to build complete solutions. He specializes in React for frontend development, Node.js for backend services, and MongoDB for databases. He helps clients build modern, efficient applications.");
+      respond("Talha is a hands-on Engineering Lead. He takes projects from client discovery and requirements through solution design, development, and rollout.");
       return;
     }
     // Projects - expanded prompts
@@ -956,16 +956,16 @@ const Jarvis = () => {
     // Specific project questions
     else if (command.includes("trumemo")) {
       const project = projectsData.projects.find(p => p.title.toLowerCase() === "trumemo");
-      respond(`Trumemo is ${project?.description || "a robust healthcare management system for agencies supporting individuals with developmental disabilities."}`);
+      respond(project?.description || "TruMemo is a healthcare operations platform for agencies supporting people with intellectual and developmental disabilities.");
     } else if (command.includes("intralign")) {
       const project = projectsData.projects.find(p => p.title.toLowerCase() === "intralign");
-      respond(`Intralign is ${project?.description || "a business development roadmap tool for strategic planning."}`);
+      respond(project?.description || "Intralign is a business development roadmap tool for strategic planning.");
     } else if (command.includes("electra")) {
       const project = projectsData.projects.find(p => p.title.toLowerCase() === "electra");
-      respond(`Electra is ${project?.description || "an AI-powered multi-agent business assistant platform."}`);
+      respond(project?.description || "Electra is an AI agent platform built for physical security teams.");
     } else if (command.includes("voyage")) {
       const project = projectsData.projects.find(p => p.title.toLowerCase().includes("voyage"));
-      respond(`Voyage Vite is ${project?.description || "a web admin panel for property and vehicle rental operations."}`);
+      respond(project?.description || "Voyage Vite is a web admin panel for property and vehicle rental operations.");
     }
     // Contact information - expanded
     if (command.includes("contact") || command.includes("email") || command.includes("how to reach") || 
@@ -983,7 +983,7 @@ const Jarvis = () => {
         command.includes("freelance") || command.includes("freelancer") || command.includes("for hire") ||
         command.includes("looking for") || command.includes("need") && command.includes("developer") ||
         command.includes("can you") && command.includes("work") || command.includes("open to")) {
-      respond("Talha is available for new projects and opportunities. He works as a Full Stack Developer and has extensive experience delivering high-quality solutions. You can contact him via email at syedtalha497@gmail.com or through the contact form to discuss your project requirements.");
+      respond("Talha is open to Engineering Lead, Tech Lead, and Senior Full Stack Engineer opportunities. You can reach him through the contact section.");
       return;
     }
     
@@ -999,14 +999,14 @@ const Jarvis = () => {
     // Years of experience
     if (command.includes("how long") || command.includes("years of experience") || command.includes("experience") && command.includes("how many") ||
         command.includes("how much experience") || command.includes("senior") || command.includes("junior")) {
-      respond("Talha has extensive experience in Full Stack Development, having completed over 500 projects and worked with more than 100 clients worldwide. His track record demonstrates strong expertise and reliability in delivering quality software solutions.");
+      respond("Talha has worked in full-stack software engineering since 2022 and has been Engineering Lead at MetaKlouds since March 2025.");
       return;
     }
     
     // Location / where is Talha
     if (command.includes("where") && (command.includes("live") || command.includes("located") || command.includes("from") || command.includes("based")) ||
         command.includes("location") || command.includes("country") || command.includes("city")) {
-      respond("Talha is a Full Stack Developer available for projects globally. He has worked with clients worldwide, demonstrating his ability to collaborate across different time zones and regions.");
+      respond("Talha is based in Peshawar, Pakistan, and is open to remote roles.");
       return;
     }
     
@@ -1022,7 +1022,7 @@ const Jarvis = () => {
         command.includes("client") && command.includes("say") || command.includes("what do clients") ||
         command.includes("rating") || command.includes("review")) {
       if (!command.includes("go to") && !command.includes("show") && !command.includes("navigate")) {
-        respond("Talha has received positive feedback from over 100 clients worldwide. You can view testimonials in the testimonials section of the portfolio. His track record speaks to his professionalism and quality of work.");
+        respond("You can read feedback from people Talha has worked with in the testimonials section.");
         return;
       }
     }
